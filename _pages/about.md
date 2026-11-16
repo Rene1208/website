@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Experimental Economics, Finance, and Metascience"
+title: "Behavioral Science and Decision-Making"
 author_profile: true
 redirect_from:
   - /about/
@@ -10,9 +10,9 @@ redirect_from:
 <div class="landing-copy" markdown="1">
 
 <a id="about-me"></a>
-I am a Postdoctoral Researcher and Lecturer in Experimental Economics, Finance, and Metascience at the Department of
-Banking and Finance, University of Innsbruck. I also serve as Scientific Coordinator of Lab Operations at the Innsbruck
-EconLab.
+I am a Postdoctoral Researcher and Lecturer at the University of Innsbruck working across behavioral science,
+decision-making, sustainability, and metascience. I also serve as Scientific Coordinator of Lab Operations at the
+Innsbruck EconLab.
 
 My research examines judgment and decision-making under risk and uncertainty, sustainable and socially responsible
 choices, and the production of credible evidence through large-scale crowd science and metascience. I combine laboratory,
