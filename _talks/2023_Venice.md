@@ -8,8 +8,6 @@ date: 2023-07-06
 location: "Venice, Italy"
 ---
 
-[]()
-
 
 <div style="text-align: justify; text-justify: inter-word;">Collective action problems emerge when individual incentives and group interests are misaligned, as in the case of
 climate change. Individuals facing collective action problems are often considered to have two options: contribute
