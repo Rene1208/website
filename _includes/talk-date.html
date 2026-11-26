@@ -1,0 +1,10 @@
+{%- if include.talk.date -%}
+  {%- assign talk_format = "%-d %B %Y" -%}
+  {%- assign talk_datetime = "%Y-%m-%d" -%}
+  {%- assign talk_day = include.talk.date | date: "%d" -%}
+  {%- if talk_day == "01" and include.talk.date_precision != "day" -%}
+    {%- assign talk_format = "%B %Y" -%}
+    {%- assign talk_datetime = "%Y-%m" -%}
+  {%- endif -%}
+  <time datetime="{{ include.talk.date | date: talk_datetime }}">{{ include.talk.date | date: talk_format }}</time>
+{%- endif -%}

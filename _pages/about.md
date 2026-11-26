@@ -10,80 +10,46 @@ redirect_from:
 <div class="landing-copy" markdown="1">
 
 <a id="about-me"></a>
-I am a Postdoctoral Researcher and Lecturer at the University of Innsbruck working across behavioral science,
-decision-making, sustainability, and metascience. I also serve as Scientific Coordinator of Lab Operations at the
-Innsbruck EconLab.
+I study how people make decisions under risk and how they respond to policies that change the costs and benefits of their choices. In my work on carbon pricing, for example, I ask what makes people willing to support a policy that can raise their own costs. In my work on financial decisions, I ask how the way people evaluate a series of investments changes the risks they take.
 
-My research examines judgment and decision-making under risk and uncertainty, sustainable and socially responsible
-choices, and the production of credible evidence through large-scale crowd science and metascience. I combine laboratory,
-online, field, and cross-country experiments with rigorous empirical analysis.
+I am a postdoctoral researcher and lecturer at the University of Innsbruck, where I also coordinate lab operations at the Innsbruck EconLab.
 
-Research Program
-======
+<p class="publication-links home-links">
+  <a href="{{ '/CVsource/CV_Rene_Schwaiger.pdf' | relative_url }}">Download CV (PDF)</a>
+  <a href="{{ '/publications/' | relative_url }}">Publications</a>
+  <a href="{{ '/working-papers/' | relative_url }}">Working Papers</a>
+</p>
+</div>
+
+<div class="landing-copy" markdown="1">
+
 <a id="research-interests"></a>
-
-My work spans three connected research areas:
-
-- **Judgment and Decision-Making Under Risk and Uncertainty:** Studying framing, investment behavior, and the cognitive
-  mechanisms underlying financial decisions.
-- **Sustainable and Socially Responsible Choices:** Examining environmental policy support, collective action, green
-  investment, and pro-environmental behavior.
-- **Crowd Science and Metascience:** Coordinating many-designs, many-analyst, multi-lab, and cross-country studies to
-  improve the robustness, transparency, and cumulative value of scientific evidence.
-
-Current Research
-======
 <a id="publications-talks"></a>
+<a id="research-program"></a>
+<a id="current-research"></a>
+## Research
 
-My recent work includes *Fifty-five Crowd-Sourced Designs Assessing Carbon Pricing Support*, accepted for publication at
-*Nature Human Behaviour*. I am joint first author and a member of the five-person core organizing team for this project,
-which evaluated 55 experimental designs with 19,558 participants. Other recent publications appear in the *Proceedings
-of the National Academy of Sciences* and *Management Science*.
+What can a short intervention change about support for carbon pricing? In [*Fifty-five crowdsourced designs assessing carbon pricing support in the USA*](/publication/2026_ManyDesignsCarbon), we ran 55 independently designed experiments with 19,558 U.S. residents. The interventions produced small average increases in support, and the effects varied across designs. I share first authorship and was part of the team that organized the study. The paper appeared in *Nature Human Behaviour*.
 
-Current manuscripts examine visible tax dividends, decision flexibility and myopic loss aversion, cognitive fatigue in
-laboratory research, and virtual nature in open-world games. Full details are available on the [publications](/publications/),
-[working papers](/working-papers/), and [talks](/talks/) pages.
+I also study how people respond once a policy is in place. In [our Austrian study](/publication/2026_Visible_Tax_Dividends), we examined support for carbon pricing while residents received the Klimabonus and after the dividend was abolished. I discussed both projects in my [November seminar at The Hong Kong Polytechnic University](/talks/2026-polyu-carbon-pricing).
 
-Research Visits and Collaboration
-======
+In [my work on risk-taking](/publication/2024_Narrow_Framing), I compare how much risk people take when they evaluate each investment on its own and when they assess their investments together. I am also interested in how much a result depends on the choices a research team makes. In one [reproducibility project](/publication/2026_Mass_Reproducibility), independent teams checked whether they could obtain the published results from the available data and code.
 
-Confirmed research visits for 2026 and 2027 include Chulalongkorn Business School, HKUST Business School, The Hong Kong
-Polytechnic University, Stanford University, and Columbia Business School. I welcome international collaboration on
-experimental research, large-scale team science, and open-science projects.
+<a id="research-visits-and-collaboration"></a>
+## Research Visits
 
-Teaching and Mentoring
-======
+I visited HKUST Business School and The Hong Kong Polytechnic University in November 2026. Research visits to Stanford University and Columbia Business School are scheduled for December 2026.
+
+## Teaching
 <a id="teaching-mentoring"></a>
+<a id="teaching-and-mentoring"></a>
 
-I teach and supervise across undergraduate, graduate, MBA, and professional programs in finance, economics,
-sustainability, and ethical decision-making. My teaching portfolio includes 32 official reports and 332 student
-questionnaires. Across the 27 reports containing global scores, average ratings are 1.29 for content and 1.38 for delivery
-on a five-point scale where 1 is the best score. More information is available on the [teaching](/teaching/) page.
+I teach finance and sustainability at undergraduate, master's and MBA level, and I supervise bachelor's and master's theses. My [teaching page](/teaching/) lists the courses I have taught and summarizes the official student evaluations.
 
-Academic Engagement
-======
-
-I contribute to the FAIRInv consortium on responsible investment, funded by the French National Research Agency with
-EUR 4.0 million for 2026-2030, and served as a contributing author to the Austrian Assessment Report on Climate Change 2.
-My academic service includes the University of Innsbruck Curriculum Committee, departmental research meetings, student
-mentoring, and conference organization. I received the 2023 Clemens August Andreae Prize for the best dissertation in
-economics at the University of Innsbruck.
-
-Get in Touch
-======
+## Contact
 <a id="get-in-touch"></a>
-
-I welcome opportunities for research collaboration and academic exchange. Please contact me at
-[rene.schwaiger@uibk.ac.at](mailto:rene.schwaiger@uibk.ac.at) or connect with me on
-[LinkedIn](https://www.linkedin.com/in/rene-schwaiger-57a4b3bb).
-
-Stay Connected
-======
 <a id="stay-connected"></a>
 
-You can also find my work and open-science projects on
-[Google Scholar](https://scholar.google.com/citations?user=FKR8WdMAAAAJ), [OSF](https://osf.io/zjkn9/),
-[ORCID](https://orcid.org/0000-0003-2607-5986), and
-[ResearchGate](https://www.researchgate.net/profile/Rene-Schwaiger).
+You can reach me at [rene.schwaiger@uibk.ac.at](mailto:rene.schwaiger@uibk.ac.at). Project materials and preregistrations are available on the [Open Science Framework](https://osf.io/zjkn9/).
 
 </div>

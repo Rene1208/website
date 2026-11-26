@@ -391,11 +391,20 @@ a:hover {
   box-shadow: none;
 }
 
+.home-links a:not(:first-child) {
+  background: transparent;
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+.home-links a:not(:first-child):hover {
+  border-color: var(--ink);
+}
+
 .map-frame iframe {
   display: block;
   width: 100%;
-  min-height: 700px;
-  height: 760px;
+  height: clamp(26rem, 72vh, 48rem);
   border: 0;
 }
 
@@ -548,7 +557,6 @@ a:hover {
   }
 
   .map-frame iframe {
-    min-height: 560px;
-    height: 70vh;
+    height: clamp(24rem, 65vh, 34rem);
   }
 }

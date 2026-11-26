@@ -5,12 +5,11 @@ permalink: /working-papers/
 author_profile: true
 ---
 
-<div class="intro-panel">Current manuscripts under review or submission, preprints, and selected research projects in progress.</div>
+<div class="intro-panel">My working papers and projects in progress. For journal articles, see <a href="{{ '/publications/' | relative_url }}">Publications</a>.</div>
 
 {% include base_path %}
 
-Working Papers and Preprints
-======
+## Working Papers and Preprints
 
 {% assign has_working_papers = false %}
 {% for post in site.publications reversed %}
@@ -24,8 +23,7 @@ Working Papers and Preprints
 No working papers are listed at the moment.
 {% endunless %}
 
-Selected Work in Progress
-======
+## Selected Work in Progress
 
 {% assign has_work_in_progress = false %}
 {% for post in site.publications reversed %}

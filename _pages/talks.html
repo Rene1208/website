@@ -3,12 +3,16 @@ layout: archive
 title: "Talks and Presentations"
 permalink: /talks/
 author_profile: true
+description: "Research seminars, conferences, and workshops, with slides from the PolyU seminar on carbon pricing."
 ---
 
-{% if site.talkmap_link == true %}
-<div class="intro-panel">Selected conference presentations, invited seminars, workshops, and discussant roles in experimental economics, finance, environmental behavior, and open science. <a href="/talkmap/">Explore the talk map</a>.</div>
-{% endif %}
+<div class="intro-panel">Selected seminars, conference presentations and workshops.{% if site.talkmap_link %} <a href="{{ '/talkmap/' | relative_url }}">Explore the talk map</a>.{% endif %}</div>
 
 {% for post in site.talks reversed %}
-{% include archive-single-talk.html %}
+  {% assign year = post.date | date: "%Y" %}
+  {% if year != previous_year %}
+    <h2>{{ year }}</h2>
+    {% assign previous_year = year %}
+  {% endif %}
+  {% include archive-single-talk.html %}
 {% endfor %}

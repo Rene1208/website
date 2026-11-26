@@ -1,0 +1,8 @@
+{% if include.talk.slidesurl %}
+  <p class="publication-links">
+    <a href="{{ include.talk.slidesurl | relative_url }}">Open Presentation</a>
+    {% if include.talk.slidespdf %}
+      <a href="{{ include.talk.slidespdf | relative_url }}">Slides (PDF)</a>
+    {% endif %}
+  </p>
+{% endif %}
