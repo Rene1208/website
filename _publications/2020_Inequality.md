@@ -2,8 +2,8 @@
 title: "Unequal Opportunities, Social Groups, and Redistribution: Evidence from Germany"
 collection: publications
 permalink: /publication/2020_Inequality
-excerpt: 'In this paper we investigate the generalizability of the role of unequal opportunities and social group
-membership in redistributive preferences and examine the interaction between these two dimensions.'
+excerpt: >-
+  In an experiment with more than 4,000 participants in Germany, people shared more with members of their own group when earning opportunities were unequal. How they shared across groups differed between native Germans and immigrants.
 date: 2022-07-25
 venue: 'Journal of Behavioral and Experimental Economics'
 paperurl: '/files/Inequality.pdf'

@@ -2,8 +2,8 @@
 title: "The Consequences of Narrow Framing for Risk-Taking: A Stress Test of Myopic Loss Aversion"
 collection: publications
 permalink: /publication/2024_Narrow_Framing
-excerpt: 'Narrow bracketing in combination with loss aversion has been shown to reduce individual risk-taking. This is
-known as myopic loss aversion (MLA) and has been corroborated by many studies.'
+excerpt: >-
+  Participants took more investment risk when they made decisions and received feedback less often. The pattern held when we changed the size of returns, how they accumulated, and the length of the investment horizon.
 date: 2026-02-01
 venue: 'Management Science'
 paperurl: '/files/MLA.pdf'

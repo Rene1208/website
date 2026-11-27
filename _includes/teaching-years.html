@@ -1,0 +1,5 @@
+{%- assign start_year = include.entry.date | date: "%Y" -%}
+{%- assign end_year = include.entry.end_date | date: "%Y" -%}
+{%- if include.entry.date -%}
+  , {{ start_year }}{%- if include.entry.end_date and end_year != start_year -%}&ndash;{{ end_year }}{%- endif -%}
+{%- endif -%}

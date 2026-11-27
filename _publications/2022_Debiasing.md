@@ -2,8 +2,8 @@
 title: "Debiasing Through Experience Sampling: The Case of Myopic Loss Aversion"
 collection: publications
 permalink: /publication/2022_Debiasing
-excerpt: 'We introduce a training intervention based on a novel tool to mitigate behavior consistent with myopic loss
-aversion (MLA).'
+excerpt: >-
+  We tested whether letting people sample investment outcomes before deciding reduced myopic loss aversion. The full-sample comparison found no statistically significant effect of the training.
 date: 2022-04-13
 venue: 'Journal of Economic Behavior & Organization'
 paperurl: '/files/Debiasing.pdf'

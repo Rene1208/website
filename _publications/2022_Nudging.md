@@ -2,8 +2,8 @@
 title: "Nudging Debtors to Pay Their Debt: Two Randomized Controlled Trials"
 collection: publications
 permalink: /publication/2022_Nudging
-excerpt: 'We conducted two large-scale, highly powered randomized controlled trials intended to
-encourage consumer debt repayments.'
+excerpt: >-
+  In two randomized trials, we changed the envelopes and letters that a debt collection agency sent to consumers. The changes did not improve repayment relative to the relevant control groups.
 date: 2022-05-06
 venue: 'Journal of Economic Behavior & Organization'
 paperurl: '/files/Nudging.pdf'

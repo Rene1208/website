@@ -2,7 +2,7 @@
 title: "Decision Flexibility, Not Information Feedback, Explains Myopic Loss Aversion"
 collection: publications
 permalink: /publication/2026_Decision_Flexibility
-excerpt: "We examine how often investors can change their decisions and how often they receive feedback to understand what drives myopic loss aversion."
+excerpt: "When investors can revise their choices more often, they often see their returns more often as well. We vary the two separately to find out which change affects risk-taking."
 date: 2026-01-01
 venue: "Working Paper"
 publication_type: "working-paper"
@@ -10,4 +10,4 @@ status: "Working paper"
 citation: "Schwaiger, R., Zeisberger, S., & Strucks, M. (2026). Decision Flexibility, Not Information Feedback, Explains Myopic Loss Aversion. Working paper."
 ---
 
-Two things often change together when investors assess their investments more frequently. They see more information about earlier returns and they have more chances to revise their choices. In this paper, Stefan Zeisberger, M. Strucks and I separate those two features to study which one accounts for differences in risk-taking.
+When investors receive updates more often, they often have more chances to revise their choices as well. Stefan Zeisberger, Michael Strucks, and I vary the timing of decisions separately from the timing of feedback. That distinction lets us test whether risk-taking changes because investors can act more often or because they see their returns more often.

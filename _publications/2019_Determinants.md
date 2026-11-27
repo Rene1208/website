@@ -2,7 +2,8 @@
 title: "Determinants of Investor Expectations and Satisfaction: A Study with Financial Professionals"
 collection: publications
 permalink: /publication/2019_Determinants
-excerpt: 'We investigate determinants of price expectations and satisfaction levels of financial professionals and students. '
+excerpt: >-
+  For the same final return, financial professionals were more satisfied and expected higher future prices after a fall followed by a recovery than after a rise followed by a decline.
 date: 2020-01-01
 venue: 'Journal of Economic Dynamics and Control'
 paperurl: '/files/Determinants.pdf'

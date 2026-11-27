@@ -11,10 +11,10 @@ locale: "en-US"
 title: "Rene Schwaiger, PhD"
 title_separator: "-"
 name: &name "Rene Schwaiger, PhD"
-description: &description "Rene Schwaiger studies how people make decisions under risk and how they respond to policies such as carbon pricing. He also studies how research choices affect the evidence we draw on."
+description: &description "Rene Schwaiger studies decision-making under uncertainty, sustainable choices, and how research design and analysis shape scientific findings."
 url: https://www.rene-schwaiger.online # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl: "" # the subpath of your site, e.g. "/blog"
-repository: "academicpages/academicpages.github.io"
+repository: "Rene1208/website"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -184,7 +184,7 @@ collections:
     output: true
     permalink: /:collection/:path/
   portfolio:
-    output: true
+    output: false
     permalink: /:collection/:path/
   talks:
     output: true

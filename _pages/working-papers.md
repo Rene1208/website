@@ -1,11 +1,12 @@
 ---
 layout: archive
 title: "Working Papers and Work in Progress"
+description: "Working papers, preprints, and ongoing research by Rene Schwaiger."
 permalink: /working-papers/
 author_profile: true
 ---
 
-<div class="intro-panel">My working papers and projects in progress. For journal articles, see <a href="{{ '/publications/' | relative_url }}">Publications</a>.</div>
+<div class="intro-panel">For journal articles, see <a href="{{ '/publications/' | relative_url }}">Publications</a>.</div>
 
 {% include base_path %}
 
@@ -13,7 +14,7 @@ author_profile: true
 
 {% assign has_working_papers = false %}
 {% for post in site.publications reversed %}
-  {% if post.publication_type == "working-paper" %}
+  {% if post.publication_type == "working-paper" or post.publication_type == "preprint" %}
     {% assign has_working_papers = true %}
     {% include archive-single.html %}
   {% endif %}

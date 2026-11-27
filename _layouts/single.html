@@ -35,7 +35,7 @@ layout: default
         {% endif %}
         
         {% if page.collection == 'teaching' %}
-          <p> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
+          <p>{{ page.type }}, <i>{{ page.venue }}</i>{% include teaching-years.html entry=page %}</p>
         {% elsif page.collection == 'publications' %}
           {% if page.publication_status %}
             <p>{{ page.publication_status }} <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }}</p>
@@ -43,6 +43,8 @@ layout: default
             <p>{{ page.status | default: "Working paper" }}, {{ page.date | default: "1900-01-01" | date: "%Y" }}</p>
           {% elsif page.publication_type == 'work-in-progress' %}
             <p>{{ page.status | default: "Work in progress" }}, {{ page.date | default: "1900-01-01" | date: "%Y" }}</p>
+          {% elsif page.publication_type == 'preprint' %}
+            <p>Preprint, {{ page.date | date: "%Y" }}</p>
           {% elsif page.venue and page.date %}
             <p>Published in <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
           {% endif %}

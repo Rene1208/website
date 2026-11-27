@@ -2,7 +2,7 @@
 title: "Virtual Nature in Open-World Games Increases Psychological Restoration and Indirectly Promotes Environmental Behavior"
 collection: publications
 permalink: /publication/2026_Video_Games_Environment
-excerpt: "A working paper examining how virtual nature in open-world games affects psychological restoration and indirectly promotes environmental behavior."
+excerpt: "We study whether spending time in virtual nature helps players feel mentally refreshed and whether that change is related to what they do for the environment afterward."
 date: 2026-01-01
 venue: "Working Paper"
 publication_type: "working-paper"
@@ -15,5 +15,4 @@ media_links:
 citation: "Flecke, S. L., Greitemeyer, T., & Schwaiger, R. (2026). Virtual Nature in Open-World Games Increases Psychological Restoration and Indirectly Promotes Environmental Behavior. Working paper."
 ---
 
-Joint work with Sarah L. Flecke and Tobias Greitemeyer. The paper studies psychological restoration as a pathway linking
-virtual nature experiences to environmental behavior.
+Sarah L. Flecke, Tobias Greitemeyer, and I study what happens when players spend time in natural settings in open-world games. We examine whether the experience helps players feel mentally refreshed and whether that feeling helps explain any change in their environmental behavior afterward.

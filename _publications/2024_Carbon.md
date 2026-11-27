@@ -2,8 +2,8 @@
 title: "Carbon Pricing, Carbon Dividends and Cooperation: Experimental Evidence"
 collection: publications
 permalink: /publication/2024_Carbon
-excerpt: 'We investigated whether carbon taxes with and without carbon dividends improve
-cooperative behavior to mitigate simulated climate change.'
+excerpt: >-
+  In an experiment with 2,116 U.S. participants, groups consumed less of an emissions-generating good under a carbon tax with dividends than under a tax alone or no tax.
 date: 2024-08-07
 venue: 'Journal of Economic Behavior & Organization'
 paperurl: '/files/Carbon.pdf'

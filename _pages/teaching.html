@@ -1,14 +1,28 @@
 ---
 layout: archive
 title: "Teaching"
+description: "Courses in finance, ethics, and sustainability, and thesis supervision by Rene Schwaiger."
 permalink: /teaching/
 author_profile: true
 ---
 
-{% include base_path %}
+{% include teaching-nav.html %}
 
-<div class="intro-panel">I teach finance and sustainability and supervise bachelor's and master's theses. My teaching record includes 32 official reports and 332 student questionnaires. In the 27 reports with overall ratings, the averages were 1.29 for course content and 1.38 for delivery on a five-point scale where 1 is best.</div>
+<div class="intro-panel">
+  <p>At the University of Innsbruck, I have taught investment and financing, corporate decision-making and societal responsibility, and ethics and sustainability. I have also taught corporate and international finance in MBA programs and portfolio management in professional education.</p>
+  <p>I start with a decision and ask students to explain how they would approach it. Once they can say why they would choose one investment or course of action over another, we can use a model to ask what would change their choice and what evidence could test that prediction.</p>
+</div>
 
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
+{% assign teaching_groups = site.teaching | sort: "title" | group_by: "teaching_group" %}
+{% assign teaching_order = "Undergraduate|Master's|MBA and Professional Education|Thesis Supervision" | split: "|" %}
+{% for group_name in teaching_order %}
+  {% assign teaching_group = teaching_groups | where: "name", group_name | first %}
+  {% if teaching_group %}
+    <section aria-labelledby="{{ group_name | slugify }}">
+      <h2 id="{{ group_name | slugify }}">{{ group_name }}</h2>
+      {% for post in teaching_group.items %}
+        {% include archive-single.html heading_level=3 %}
+      {% endfor %}
+    </section>
+  {% endif %}
 {% endfor %}

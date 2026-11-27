@@ -2,9 +2,8 @@
 title: "Nature Experiences and Pro-Environmental Behavior: Evidence from a Randomized Controlled Trial"
 collection: publications
 permalink: /publication/2024_Nature
-excerpt: 'Exposure to nature is positively associated with pro-environmental behavior, though causal evidence to date is
-limited. We conducted a randomized controlled trial with N=542 participants, to explore whether a one-time encounter
-with nature can lead individuals to behave more pro-environmentally.'
+excerpt: >-
+  In a randomized experiment with 542 participants, people donated more to conservation after walking through a park than after watching a video of a nature walk. We found no evidence of higher donations in the other two comparisons.
 date: 2024-08-08
 venue: 'Journal of Environmental Psychology'
 paperurl: '/files/Nature.pdf'

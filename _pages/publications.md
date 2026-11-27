@@ -1,13 +1,12 @@
 ---
 layout: archive
 title: "Publications"
+description: "Journal articles by Rene Schwaiger on decision-making under risk, sustainability, and metascience."
 permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="intro-panel">My journal articles, most recent first. See <a href="{{ '/working-papers/' | relative_url }}">Working Papers</a> for preprints and ongoing research.</div>
-{% endif %}
+<div class="intro-panel">Journal articles, most recent first. For preprints and ongoing projects, see <a href="{{ '/working-papers/' | relative_url }}">Working Papers</a>.</div>
 
 {% include base_path %}
 

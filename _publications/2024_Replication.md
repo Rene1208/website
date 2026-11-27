@@ -2,9 +2,8 @@
 title: "Examining the Replicability of Online Experiments Selected by a Decision Market"
 collection: publications
 permalink: /publication/2024_Replication
-excerpt: 'We implemented a decision market on 41 systematically selected MTurk social science experiments published in
-PNAS between 2015 and 2018. Social scientists traded on the outcome of direct replications, knowing that certain studies
-would be selected for replication based on market prices.'
+excerpt: >-
+  We asked researchers to trade on whether 41 published experiments would replicate. Among the studies selected for direct replication, 83% of the highest-priced group replicated, compared with 33% of the lowest-priced group.
 date: 2025-02-01
 venue: 'Nature Human Behaviour'
 paperurl: '/files/Replication.pdf'

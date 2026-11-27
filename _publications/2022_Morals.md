@@ -2,8 +2,8 @@
 title: "Mean Markets or Kind Commerce?"
 collection: publications
 permalink: /publication/2022_Morals
-excerpt: 'Does market interaction influence morality? We study a particular angle of this classic question theoretically
-and experimentally.'
+excerpt: >-
+  We use a model of reciprocity to ask whether successful market exchange changes how people treat others afterward. The experiments broadly support the model's predictions, though not in every setting.
 date: 2022-04-12
 venue: 'Journal of Public Economics'
 paperurl: '/files/Morals.pdf'

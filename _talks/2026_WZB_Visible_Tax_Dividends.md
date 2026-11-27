@@ -8,5 +8,4 @@ date: 2026-04-01
 location: "Berlin, Germany"
 ---
 
-Invited research seminar at the WZB Berlin Social Science Center on visible tax dividends and support for carbon pricing
-in Austria.
+I presented our [study of Austria's carbon dividend](/publication/2026_Visible_Tax_Dividends). We asked how much residents knew about the Klimabonus and whether informing them about the policy changed their support for carbon pricing.
