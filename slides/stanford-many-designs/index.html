@@ -1167,6 +1167,9 @@ html.presenter-laser-active .reveal * { cursor: none !important; }
 .reveal [data-fig="robustness"] .robustness-caption{flex:none;color:#496269;font-size:16px;font-weight:400;line-height:1.3;text-align:center;margin-top:5px;}
 @media (prefers-reduced-motion:reduce){.reveal [data-fig="robustness"] .figmount *{transition:none!important;}}
 
+.reveal .stanford-backup-divider h1{font-size:64px;line-height:1.12;letter-spacing:-.016em;}
+.reveal .stanford-backup-divider h1::after{content:"";display:block;width:72px;height:3px;background:var(--accent);margin:24px auto 0;}
+
 .reveal .stanford-title-sub{font-size:26px;font-weight:300;line-height:1.35;color:#536b70;margin:22px 0 30px;max-width:810px;}
 .reveal .stanford-detail-link{position:absolute;right:30px;top:25px;z-index:1;font-size:14px;line-height:20px;font-weight:400;color:#dfedef;border-bottom:1px solid #789499;}
 .reveal .stanford-detail-link:hover{color:#fff;border-color:#ed811b;}
@@ -1832,6 +1835,11 @@ margin-right: 0; }
 <section id="innsbruck" class="slide level2 polyu-slide" data-part="Research agenda" data-no-chrome="true" data-fig="innsbruck-agenda" data-reset-on-entry="true">
 <h2>What I’m currently working on in Innsbruck</h2>
 <div class="innsbruck-stage"><div class="figmount"></div><a class="innsbruck-discuss" href="#/discussion" data-backup-target="discussion">Discussion and contact ↗</a><a class="innsbruck-contact" href="https://www.rene-schwaiger.online/">rene-schwaiger.online</a></div><div class="fragment" data-figstep="1" style="display:none"></div><div class="fragment" data-figstep="2" style="display:none"></div><div class="fragment" data-figstep="3" style="display:none"></div><div class="fragment" data-figstep="4" style="display:none"></div><div class="fragment" data-figstep="5" style="display:none"></div>
+
+</section>
+<section id="backup-slides" class="slide level2 polyu-slide" data-part="Backup" data-backup="true" data-backup-divider="true" data-no-chrome="true">
+<h2>Backup slides</h2>
+<div class="standout-slide stanford-backup-divider"><h1>Backup slides</h1></div>
 
 </section>
 <section id="design-profiles" class="slide level2 polyu-slide" data-part="Backup" data-backup="true" data-fig="design-profiles" data-reset-on-entry="true">
@@ -6458,6 +6466,7 @@ window.MDC.designProfiles={"teams":[{"id":"ABA28","cluster":1,"factor1":-2.19244
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   let staticMode = snapshot || qa !== null || query.has('print-pdf');
   let deck, ready = false, entryToken = 0, sections = [], mainSections = [];
+  const pageLabels = new Map();
   let footer, header, fontsReady, beforePrintStatic = null;
   let laser = null, laserActive = false, laserInside = false, laserFrame = 0;
   let laserX = innerWidth / 2, laserY = innerHeight / 2, zoomEscape = false;
@@ -6628,7 +6637,7 @@ window.MDC.designProfiles={"teams":[{"id":"ABA28","cluster":1,"factor1":-2.19244
     const mainIndex = mainSections.indexOf(current);
     const fraction = mainIndex < 0 ? 1 : mainIndex / Math.max(1, mainSections.length - 1);
     document.querySelectorAll('.ftprog > span,.secprog > span').forEach(span => span.style.width = `${fraction * 100}%`);
-    footer.querySelector('.ft-page').textContent = mainIndex < 0 ? `Backup ${sections.indexOf(current) - mainSections.length + 1}` : `${mainIndex + 1} / ${mainSections.length}`;
+    footer.querySelector('.ft-page').textContent = pageLabels.get(current);
     const show = !current.hasAttribute('data-no-chrome');
     footer.classList.toggle('show', show);
     header.classList.toggle('show', show);
@@ -6653,7 +6662,7 @@ window.MDC.designProfiles={"teams":[{"id":"ABA28","cluster":1,"factor1":-2.19244
   function prepareSnapshot() {
     setStatic(true);
     document.documentElement.classList.add('psd-snapshot');
-    sections.forEach((section, index) => {
+    sections.forEach(section => {
       section.querySelectorAll('.fragment').forEach(fragment => fragment.classList.add('visible'));
       if (!section.hasAttribute('data-no-chrome')) {
         const printFooter = document.createElement('div');
@@ -6662,8 +6671,7 @@ window.MDC.designProfiles={"teams":[{"id":"ABA28","cluster":1,"factor1":-2.19244
         name.textContent = 'Rene Schwaiger · Stanford RepTea · 9 December 2026';
         const number = document.createElement('span');
         number.className = 'pf-page';
-        number.textContent = index < mainSections.length
-          ? `${index + 1} / ${mainSections.length}` : `Backup ${index - mainSections.length + 1}`;
+        number.textContent = pageLabels.get(section);
         printFooter.append(name, number);
         (section.querySelector('.frame') || section).appendChild(printFooter);
       }
@@ -6677,6 +6685,12 @@ window.MDC.designProfiles={"teams":[{"id":"ABA28","cluster":1,"factor1":-2.19244
     await fontsReady;
     sections = Array.from(document.querySelectorAll('.reveal > .slides > section'));
     mainSections = sections.filter(section => !section.hasAttribute('data-backup'));
+    let mainNumber = 0, backupNumber = 0;
+    for (const section of sections) {
+      const label = section.hasAttribute('data-backup-divider') ? '' :
+        section.hasAttribute('data-backup') ? `Backup ${++backupNumber}` : `${++mainNumber} / ${mainSections.length}`;
+      pageLabels.set(section, label);
+    }
     // Cache deterministic flight paths once; each first-click reveal reuses them.
     document.querySelectorAll('.coverage-highlight circle').forEach((dot, index) => {
       dot.style.setProperty('--dot-delay', `${index * 42}ms`);
