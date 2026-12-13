@@ -1,0 +1,1 @@
+Synthetic practice data. Use the same column names and coding as your discovery file. Posture and hormones. Does hormone change differ between posture groups? Columns: id, group (A/B), change in the assay units.
