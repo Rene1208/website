@@ -1,1 +1,0 @@
-Synthetic practice data. Use the same column names and coding as your discovery file. Music and age. Does reported age differ between music conditions? Columns: id, condition (A/B), age in years.
