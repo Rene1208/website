@@ -1,7 +1,6 @@
 'use strict';
 
-// Set this to the verified GitHub Codespace name when the workspace is provisioned.
-const defaultWorkspace = '';
+const defaultWorkspace = 'glowing-carnival-499gxw76p76h779p';
 const namePattern = /^[a-z0-9](?:[a-z0-9-]{0,56}[a-z0-9])?$/;
 const portSuffix = '-8765.app.github.dev';
 const form = document.getElementById('codespace-form');
@@ -25,6 +24,7 @@ function connect(name) {
   document.getElementById('participant').href = base + '/register';
   document.getElementById('coordinator').href = base + '/coordination';
   document.getElementById('roles').hidden = false;
+  document.getElementById('resume').href = 'https://github.com/codespaces/' + name;
   const workspaces = document.getElementById('workspaces');
   workspaces.href = 'https://github.com/codespaces/' + name;
   workspaces.textContent = 'your GitHub Codespace';

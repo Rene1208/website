@@ -10,7 +10,7 @@
   <link rel="icon" href="../study-preview/assets/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../study-preview/assets/site.css">
   <link rel="stylesheet" href="test.css">
-  <script defer src="launcher.js"></script>
+  <script defer src="launcher.js?v=workspace1"></script>
 </head>
 <body>
   <main class="test-entry">
@@ -23,10 +23,19 @@
           <a class="btn primary" id="participant">Register as a participant</a>
           <a class="btn secondary" id="coordinator">Open coordinator dashboard</a>
         </div>
-        <p>Use a second browser profile for the coordinator account to keep both roles signed in. In the dashboard, choose <strong>Export records</strong> and find the participant’s submission ID in <strong>Analysis log.csv</strong>.</p>
+        <p>If the portal is asleep, <a id="resume" href="https://github.com/codespaces">resume the private workspace</a>.</p>
+        <details>
+          <summary>Test one submission and export</summary>
+          <ol>
+            <li>Register an individual fictional participant. Choose <strong>Start first task</strong>, answer both prior data access questions and select <strong>Save my answers</strong>.</li>
+            <li>For each of the two plans, select <strong>Fill with a practice example</strong>, tick the confirmation and select <strong>Lock plan</strong>.</li>
+            <li>On the next task, select the music dataset and enter a distinctive <strong>Analysis description</strong>, such as “My export test 01”. Fill with a practice example, tick the confirmation and select <strong>Record analysis</strong>.</li>
+            <li>In another browser profile, sign in to the same GitHub account and open the coordinator dashboard. Use <code>coordinator@practice.invalid</code>. The portal password is in <code>instance/practice/coordinator-password</code> in your private Codespace. Choose <strong>Export records</strong>, open <strong>Analysis log.csv</strong> in the ZIP and search for your description.</li>
+          </ol>
+        </details>
       </div>
       <details id="setup" open>
-        <summary>Connect the test workspace</summary>
+        <summary>Change test workspace</summary>
         <p>Open <a href="https://github.com/codespaces" id="workspaces">your GitHub Codespaces</a> and start the workspace for <a href="https://github.com/Rene1208/strategic-analyses-portal">strategic-analyses-portal</a>. In <strong>Ports</strong>, copy the forwarded address for port 8765.</p>
         <form id="codespace-form">
           <label for="address">Codespace name or forwarded address</label>
