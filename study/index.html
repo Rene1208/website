@@ -15,7 +15,8 @@
   <link rel="stylesheet" href="../study-preview/assets/site.css">
   <link rel="stylesheet" href="../study-preview/assets/invitation.css">
   <link rel="stylesheet" href="landing.css">
-  <script defer src="../study-preview/assets/site.js"></script>
+  <link rel="stylesheet" href="quick-links.css">
+  <script defer src="quick-links.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -24,11 +25,23 @@
       <a class="brand" href="./" aria-label="Psychology Data Study home"><img src="../study-preview/assets/mark.svg" width="41" height="41" alt=""><span>Psychology<strong>Data Study</strong></span></a>
       <nav aria-label="Main navigation">
         <a class="participation-link" href="#participate">Participation</a>
-        <details class="nav-menu account-menu">
-          <summary>Sign in</summary>
-          <div class="nav-pop">
-            <a href="https://glowing-carnival-499gxw76p76h779p-8765.app.github.dev/login?role=analyst">Researcher sign in</a>
-            <a href="https://glowing-carnival-499gxw76p76h779p-8765.app.github.dev/login?role=coordinator">Admin sign in</a>
+        <details class="nav-menu quick-menu">
+          <summary>Quick links</summary>
+          <div class="nav-pop quick-panel">
+            <div class="quick-group">
+              <p>Study information</p>
+              <a href="#study">Study overview</a>
+              <a href="#participate">Before you sign up</a>
+              <a href="#what-next">After you register</a>
+              <a href="#privacy">Participation &amp; privacy</a>
+              <a href="mailto:rene.schwaiger@uibk.ac.at">Contact the study team</a>
+            </div>
+            <div class="quick-group">
+              <p>Your account</p>
+              <a href="https://glowing-carnival-499gxw76p76h779p-8765.app.github.dev/register">Register to participate</a>
+              <a href="https://glowing-carnival-499gxw76p76h779p-8765.app.github.dev/login?role=analyst">Researcher sign in</a>
+              <a href="https://glowing-carnival-499gxw76p76h779p-8765.app.github.dev/login?role=coordinator">Admin sign in</a>
+            </div>
           </div>
         </details>
       </nav>
@@ -56,6 +69,7 @@
         <dl class="participant-questions">
           <div><dt>Who can take part?</dt><dd>Anyone with a PhD or enrolled in a doctoral programme. You can work alone or with one other eligible researcher.</dd></div>
           <div><dt>How do we sign up as a pair?</dt><dd>One of you selects “Pair” when registering, enters the other person’s email and shares the private invitation link. Your partner uses that link to create their own login. You submit one set of analyses together.</dd></div>
+          <div id="what-next" tabindex="-1"><dt>What happens after I register?</dt><dd>When your workspace opens, you’ll see instructions for the first task. You can save a draft and come back to it. Once you check your entries and lock the task, the next one opens.</dd></div>
           <div><dt>What will I do?</dt><dd>For each task, we’ll give you a question and the files you need. Run your analysis in your preferred software, then record your choices, code and results in your workspace.</dd></div>
           <div><dt>How much time should I set aside?</dt><dd>For the full study, our first estimate is 8–12 hours of active work per team in total, whether you work alone or as a pair. You can spread the work across several sessions. We’ll check this estimate in the pilot. We propose giving you four weeks to submit, starting when your team’s workspace opens for the tasks. There’s no deadline for practice.</dd></div>
           <div><dt>Can I come back later?</dt><dd>Yes. Save a draft and sign back in when you’re ready. You can check your work before you lock it. Once you lock a task, you can download a dated receipt of what you submitted.</dd></div>
