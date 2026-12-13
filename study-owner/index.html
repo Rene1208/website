@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; frame-src 'self' about:; connect-src 'self'; form-action 'none'; object-src 'none'; base-uri 'none'">
+  <title>Coordinator sign in · Psychology Data Study</title>
+  <link rel="icon" href="../study-preview/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../study-preview/assets/site.css">
+  <link rel="stylesheet" href="owner.css">
+  <script src="owner.js" defer></script>
+</head>
+<body>
+  <main id="login" class="owner-entry">
+    <header class="owner-brand"><img src="../study-preview/assets/mark.svg" width="42" height="42" alt="">Psychology<br>Data Study</header>
+    <section class="owner-form" aria-labelledby="login-title">
+      <h1 id="login-title">Coordinator sign in</h1>
+      <p>Enter your password to open the private study preview.</p>
+      <form id="login-form">
+        <label for="password">Password</label>
+        <input id="password" type="password" autocomplete="current-password" required>
+        <button class="btn primary" type="submit">Sign in</button>
+        <p id="login-status" class="status-line" role="status" aria-live="polite"></p>
+      </form>
+      <noscript>Enable JavaScript in your browser to unlock this preview.</noscript>
+    </section>
+  </main>
+  <main id="private-view" hidden>
+    <header class="owner-bar">
+      <strong>Private coordinator preview</strong>
+      <button class="btn secondary" id="lock" type="button">Sign out</button>
+    </header>
+    <div id="workspace"></div>
+  </main>
+</body>
+</html>
