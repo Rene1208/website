@@ -22,3 +22,15 @@
 .account-menu[open] summary::after { transform: translateY(.18rem) rotate(225deg); }
 .account-menu summary:hover { color: var(--rust); }
 .account-menu summary:focus-visible { outline: 3px solid #327493; outline-offset: 3px; }
+.participation-link, .mast .account-menu .nav-pop a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.participation-link:hover { color: var(--rust); }
+.invite-next { margin-top: 1.5rem; }
+.invite-status { font-size: .9rem; }
+.foot > div > a { display: inline-flex; align-items: center; min-height: 44px; }
+@media (max-width: 700px) {
+  .foot > div { gap: 0 1rem; }
+}
