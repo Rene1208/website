@@ -1,0 +1,47 @@
+.invitation { --oxide: #98452f; }
+.invite-spread, .invite-section {
+  display: grid;
+  grid-template-columns: minmax(0, 0.84fr) minmax(0, 1.16fr);
+  column-gap: clamp(2.25rem, 5vw, 5.5rem);
+}
+.invite-spread { align-items: center; padding-block: clamp(3rem, 5.6vw, 6.3rem); }
+.invite-letter h1, .invite-side h2, .participant-questions dt, .team-colophon span {
+  font-family: var(--serif); font-weight: 400; font-optical-sizing: auto;
+}
+.invite-letter h1 { margin: 0; font-size: clamp(3.85rem, 6.5vw, 6.85rem); line-height: .95; letter-spacing: -.053em; }
+.invite-letter em, .invite-side em { color: var(--oxide); font-weight: 400; }
+.invite-lead { max-width: 38ch; margin: 1.45rem 0 1.65rem; font-size: clamp(1.03rem, 1.3vw, 1.3rem); line-height: 1.54; letter-spacing: -.02em; }
+.invite-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .65rem 1.35rem; }
+.invitation .under { font-size: .9rem; }
+.invite-status { margin: .8rem 0 0; color: var(--quiet); font-size: .82rem; }
+.analytical-paths { margin: 0; min-width: 0; }
+.analytical-paths img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+.analytical-paths figcaption { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .2rem .8rem; margin-top: .7rem; }
+.analytical-paths figcaption i { font: italic clamp(1.03rem, 1.4vw, 1.37rem)/1.23 var(--serif); }
+.analytical-paths figcaption span { color: var(--quiet); font-size: .8rem; }
+.invite-section { padding-block: clamp(2.5rem, 4.8vw, 5rem); border-top: 1px solid var(--ink); }
+.invite-side h2 { margin: 0 0 1.2rem; line-height: .99; letter-spacing: -.046em; font-size: clamp(2.5rem, 4.25vw, 4.4rem); }
+.participant-questions, .participant-questions dd { margin: 0; }
+.participant-questions > div + div { margin-top: 1.2rem; padding-top: 1.05rem; border-top: 1px solid var(--line); }
+.participant-questions dt { margin-bottom: .36rem; font-size: clamp(1.55rem, 2.05vw, 2.1rem); line-height: 1.14; letter-spacing: -.028em; }
+.participant-questions dd { max-width: 59ch; color: var(--quiet); line-height: 1.58; }
+.team-colophon { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.65rem 2rem; align-content: start; }
+.team-colophon span, .team-colophon small { display: block; }
+.team-colophon span { font-size: 1.4rem; line-height: 1.22; letter-spacing: -.025em; }
+.team-colophon small { margin-top: .3rem; color: var(--quiet); font-size: .875rem; line-height: 1.4; }
+
+@media (max-width: 980px) {
+  .invite-spread, .invite-section { grid-template-columns: minmax(0,.9fr) minmax(0,1.1fr); gap: 2rem; }
+  .invite-letter h1 { font-size: clamp(3.15rem, 6.9vw, 4.35rem); }
+}
+@media (max-width: 700px) {
+  .invite-spread, .invite-section { grid-template-columns: minmax(0,1fr); gap: 1.45rem; }
+  .invite-spread { padding-block: 2.3rem 1.8rem; }
+  .invite-letter h1 { font-size: clamp(3.4rem, 11.2vw, 4.7rem); }
+  .invite-lead { margin: 1rem 0 1.25rem; max-width: 40ch; }
+  .invite-section { padding-block: 2rem 2.3rem; }
+  .invite-side h2 { margin-bottom: .55rem; font-size: 2.5rem; }
+  .invite-side h2 br { display: none; }
+  .team-colophon { gap: 1.2rem 1rem; }
+}
+@media (max-width: 440px) { .team-colophon { grid-template-columns: minmax(0,1fr); } }
