@@ -1,0 +1,13 @@
+[hidden] { display: none !important; }
+.test-entry { width: min(100%,72rem); margin: 0 auto; padding: 1.5rem clamp(1.3rem,5vw,4.5rem); }
+.test-brand { display: flex; align-items: center; gap: .8rem; font-weight: 700; line-height: 1.15; }
+.test-panel { max-width: 38rem; margin: clamp(3rem,10vh,7rem) auto; }
+.test-panel h1 { font: 400 clamp(2.8rem,6vw,4rem)/1.05 var(--serif,Georgia,serif); letter-spacing: -.045em; }
+.test-panel p { line-height: 1.55; }
+.role-actions { display: flex; gap: .65rem; flex-wrap: wrap; margin: 1.5rem 0; }
+.test-panel details { margin: 1.75rem 0; padding-block: 1rem; border-block: 1px solid var(--line,#cbc6b8); }
+.test-panel summary { cursor: pointer; font-weight: 600; }
+.test-panel label { display: block; margin-bottom: .4rem; font-weight: 600; }
+.test-panel input { display: block; width: 100%; padding: .75rem; margin-bottom: .8rem; background: #fff; border: 1px solid #65777a; border-radius: .25rem; color: inherit; font: inherit; }
+.test-panel a:not(.btn) { text-decoration: underline; }
+#feedback:empty { margin: 0; }

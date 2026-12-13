@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; font-src 'self'; form-action 'none'; base-uri 'none'">
+  <title>Private test · Psychology Data Study</title>
+  <link rel="icon" href="../study-preview/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../study-preview/assets/site.css">
+  <link rel="stylesheet" href="test.css">
+  <script defer src="launcher.js"></script>
+</head>
+<body>
+  <main class="test-entry">
+    <header class="test-brand"><img src="../study-preview/assets/mark.svg" width="42" height="42" alt="">Psychology<br>Data Study</header>
+    <section class="test-panel" aria-labelledby="title">
+      <h1 id="title">Private study test</h1>
+      <p>Submit a fictional analysis as a participant and check it in the coordinator export. Sign in to GitHub as the owner of the test workspace.</p>
+      <div id="roles" hidden>
+        <div class="role-actions">
+          <a class="btn primary" id="participant">Register as a participant</a>
+          <a class="btn secondary" id="coordinator">Open coordinator dashboard</a>
+        </div>
+        <p>Use a second browser profile for the coordinator account to keep both roles signed in. In the dashboard, choose <strong>Export records</strong> and find the participant’s submission ID in <strong>Analysis log.csv</strong>.</p>
+      </div>
+      <details id="setup" open>
+        <summary>Connect the test workspace</summary>
+        <p>Open <a href="https://github.com/codespaces" id="workspaces">your GitHub Codespaces</a> and start the workspace for <a href="https://github.com/Rene1208/strategic-analyses-portal">strategic-analyses-portal</a>. In <strong>Ports</strong>, copy the forwarded address for port 8765.</p>
+        <form id="codespace-form">
+          <label for="address">Codespace name or forwarded address</label>
+          <input id="address" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" required>
+          <button class="btn secondary" type="submit">Use this workspace</button>
+          <p id="feedback" role="status"></p>
+        </form>
+      </details>
+      <noscript>Open the workspace from GitHub, then open port 8765 in the Ports tab to use the portal.</noscript>
+    </section>
+  </main>
+</body>
+</html>
