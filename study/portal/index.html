@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="noindex, nofollow, noarchive">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' https://glowing-carnival-499gxw76p76h779p-8765.app.github.dev/static/mark.svg; font-src 'self'; form-action 'none'; base-uri 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; font-src 'self'; form-action 'none'; base-uri 'none'">
   <title>Practice portal · Psychology Data Study</title>
   <link rel="icon" href="../../study-preview/assets/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../../study-preview/assets/site.css">
-  <script src="open.js" defer></script>
+  <script src="open.js?host=railway" defer></script>
 </head>
 <body>
   <header class="mast">
@@ -19,12 +19,11 @@
   </header>
   <main class="wrap page">
     <h1 class="form-title" id="title">Practice portal</h1>
-    <p class="lede" id="status" role="status" hidden></p>
-    <div class="action-row" id="actions" hidden>
-      <button class="btn primary" id="retry" type="button">Try again</button>
-      <a class="under" href="mailto:rene.schwaiger@uibk.ac.at">Contact the study team</a>
+    <div class="action-row">
+      <a class="btn primary" data-action="register" href="https://portal-production-e7cb2daa.up.railway.app/register">Register to participate</a>
+      <a class="btn secondary" data-action="researcher" href="https://portal-production-e7cb2daa.up.railway.app/login?role=analyst">Researcher sign in</a>
+      <a class="btn secondary" data-action="admin" href="https://portal-production-e7cb2daa.up.railway.app/login?role=coordinator">Admin sign in</a>
     </div>
-    <noscript><p>Enable JavaScript to open the practice portal, or <a href="mailto:rene.schwaiger@uibk.ac.at">contact the study team</a>.</p></noscript>
     <p><a class="under" href="../">Back to the study</a></p>
   </main>
 </body>
