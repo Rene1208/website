@@ -1,0 +1,20 @@
+.workspace-shortcuts { display: flex; flex-wrap: wrap; gap: .5rem 1.3rem; margin: 0 0 1rem; }
+.research-question { max-width: 68ch; margin: .6rem 0 .9rem; padding-inline-start: .85rem; border-inline-start: 2px solid var(--rust); }
+.research-question p { margin: 0; color: var(--ink); line-height: 1.45; }
+.research-question p + p { margin-top: .35rem; color: var(--quiet); font-size: .92rem; }
+.dataset-status .research-question { font-size: .9rem; margin-bottom: .4rem; }
+.workspace-shortcuts a, .past-tasks a { display: inline-block; padding: .5rem 0; text-underline-offset: .2em; }
+.dataset-status { display: flex; align-items: center; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--line); padding: 1rem 0; }
+.dataset-status h3 { margin: 0; font-size: 1rem; }
+.dataset-status p { margin: .2rem 0 0; color: var(--quiet); }
+.dataset-status a { padding: .5rem 0; }
+.result-count { color: var(--blue); white-space: nowrap; font-size: .9rem; }
+.past-tasks { list-style: none; margin: 0; padding: 0; }
+.past-tasks li + li { border-top: 1px solid var(--line); }
+.past-tasks a { min-height: 2.75rem; }
+.history-page { max-width: 58rem; }
+#record-analysis, #registered-progress, #current-log, #past-work { scroll-margin-top: 1rem; }
+@media (max-width: 520px) {
+  #registered-progress .panel-heading { display: block; margin-bottom: .8rem; }
+  .dataset-status { align-items: flex-start; }
+}

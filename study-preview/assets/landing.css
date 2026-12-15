@@ -1,0 +1,19 @@
+.invite-letter { container-type: inline-size; }
+.invite-actions {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: .7rem 1.35rem;
+  justify-items: start;
+}
+.invite-actions .invite-status { grid-column: 1 / -1; grid-row: 2; margin: 0; }
+.invite-actions .under { grid-column: 2; grid-row: 1; }
+@container (max-width: 20.5rem) {
+  .invite-actions { grid-template-columns: 1fr; }
+  .invite-actions .under { grid-column: 1; grid-row: 3; }
+}
+.invite-next { margin-top: 1.5rem; }
+.invite-status { font-size: .9rem; }
+.foot > div > a { display: inline-flex; align-items: center; min-height: 44px; }
+@media (max-width: 700px) {
+  .foot > div { gap: 0 1rem; }
+}
